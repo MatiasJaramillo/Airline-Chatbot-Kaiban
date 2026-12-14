@@ -41,6 +41,22 @@ Try asking:
 
 ---
 
+## Tech stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Language | Python 3.12 | One language for UI, agent, RAG and evals. |
+| UI + hosting | Streamlit, Streamlit Community Cloud | Chat widgets and streaming built in; free deploy straight from GitHub. |
+| LLM | OpenAI Responses API, `gpt-6-luna` | Native tool calling and streaming; cheap and fast enough for chat. |
+| Embeddings | OpenAI `text-embedding-3-small` | Good quality for English and Hindi at a low price. |
+| Vector search | NumPy (cosine on normalised vectors) | 404 vectors fit in memory, so exact search takes milliseconds without a database. |
+| Flight data | Mock provider in Amadeus Flight Offers format | Realistic responses and errors with no API account; can be swapped for a real API. |
+| Evals | Plain Python scripts + an LLM judge | No test framework is needed to run the same agent as the app. |
+
+More on these choices under [Design decisions & trade-offs](#design-decisions--trade-offs).
+
+---
+
 ## Architecture
 
 ```mermaid
