@@ -74,6 +74,8 @@ class MockAmadeusProvider:
             return api_error(425, "INVALID DATE", "Date/Time is in the past", "departureDate")
         if day > self.today + timedelta(days=360):
             return api_error(425, "INVALID DATE", "Date is too far in the future", "departureDate")
+        if not isinstance(adults, int) or not 1 <= adults <= 9:
+            return api_error(477, "INVALID FORMAT", "adults must be between 1 and 9", "adults")
         if travel_class not in CLASSES:
             return api_error(477, "INVALID FORMAT", f"travelClass must be one of {CLASSES}", "travelClass")
 
@@ -87,6 +89,8 @@ class MockAmadeusProvider:
 
         offers = [self._offer(str(i + 1), legs, day, adults, travel_class)
                   for i, legs in enumerate(itineraries)]
+        # Like the real API: only flights with a seat for every traveller are offered.
+        offers = [o for o in offers if o["numberOfBookableSeats"] >= adults]
         offers.sort(key=lambda o: o["itineraries"][0]["segments"][0]["departure"]["at"])
         offers = offers[:max_results]
         for i, o in enumerate(offers, 1):

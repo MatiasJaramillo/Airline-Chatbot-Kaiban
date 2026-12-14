@@ -1,0 +1,921 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-12-14",
+  "runs": 3,
+  "results": [
+    {
+      "name": "prepaid excess baggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers that paying for extra baggage in advance is cheaper and adds relevant details about the potential savings and how it works.",
+      "ttft_s": 1.74,
+      "total_s": 2.27,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Is it cheaper to pay for extra baggage before I get to the airport?"
+      ],
+      "answer": "Yes. Air India says you can save **up to 20%** by prepaying for excess baggage compared with airport charges. You can purchase it after booking your ticket; any weight beyond your prepaid allowance is charged at the airport rate.\n\nSource: [Excess Baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html)"
+    },
+    {
+      "name": "prepaid excess baggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers that advance payment can be cheaper and explains the savings and ways to prepay.",
+      "ttft_s": 1.85,
+      "total_s": 2.58,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Is it cheaper to pay for extra baggage before I get to the airport?"
+      ],
+      "answer": "Yes. Air India says you can save **up to 20%** by paying for excess baggage in advance compared with airport charges. You can prepay after booking through **Manage Booking**, customer support, or an authorised Air India office or agent. Prices can change, and any weight beyond what you prepaid is charged at the airport rate.\n\nSource: [Air India — Excess baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html)"
+    },
+    {
+      "name": "prepaid excess baggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers that paying in advance can be cheaper and gives relevant timing and savings details.",
+      "ttft_s": 1.52,
+      "total_s": 2.19,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Is it cheaper to pay for extra baggage before I get to the airport?"
+      ],
+      "answer": "Yes. Prepaying for excess baggage can save you **up to 20%** compared with airport charges. You can purchase it after booking, up to **2 hours before departure**; for a single bag over the weight limit, extra allowance can be bought up to **6 hours before your flight**. The price may change, so the amount shown at purchase is final.\n\n[Source: Air India excess baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html)"
+    },
+    {
+      "name": "liquids in hand luggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a 200 ml shampoo bottle is allowed in hand luggage and gives relevant alternatives.",
+      "ttft_s": 1.8,
+      "total_s": 2.53,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I bring a 200 ml bottle of shampoo in my hand luggage?"
+      ],
+      "answer": "No. Shampoo is treated as a liquid, and cabin-baggage containers must be **100 ml or less**. A 200 ml bottle won’t be accepted, even if it’s only partly full. Pack it in your checked baggage or transfer it to a container of 100 ml or less, carried in a 1 litre transparent resealable bag.\n\nSource: [Air India baggage FAQs](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html)"
+    },
+    {
+      "name": "liquids in hand luggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a 200 ml shampoo bottle can go in hand luggage and gives practical alternatives.",
+      "ttft_s": 1.43,
+      "total_s": 2.18,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I bring a 200 ml bottle of shampoo in my hand luggage?"
+      ],
+      "answer": "No. Shampoo is a liquid, and hand-luggage containers must be **100 ml or less**. A 200 ml bottle isn’t accepted, even if it’s only partly full. Put it in your checked baggage or transfer some into a container of 100 ml or less, carried in a 1 litre transparent re-sealable bag.\n\nSource: [Air India baggage FAQ](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html)"
+    },
+    {
+      "name": "liquids in hand luggage",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a 200 ml shampoo bottle can go in hand luggage and offers relevant alternatives.",
+      "ttft_s": 2.23,
+      "total_s": 2.99,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I bring a 200 ml bottle of shampoo in my hand luggage?"
+      ],
+      "answer": "No. Shampoo counts as a liquid, and cabin containers must be **100 ml or less**—a 200 ml bottle won’t be accepted even if it’s only partly full. Place it in checked baggage, or transfer some into a container of 100 ml or less and carry it in a 1 litre transparent re-sealable bag.\n\nSource: [Air India cabin baggage rules](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html)"
+    },
+    {
+      "name": "Heathrow counter closing",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers when Air India check-in counters close at London Heathrow, stating the 75-minute cutoff.",
+      "ttft_s": 1.55,
+      "total_s": 1.89,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "When do the check-in counters close at London Heathrow?"
+      ],
+      "answer": "Air India check-in counters at London Heathrow (LHR) close **75 minutes before the scheduled departure** for international flights.\n\nSource: [International check-in procedures](https://www.airindia.com/in/en/experience/airport/international-checkin.html)"
+    },
+    {
+      "name": "Heathrow counter closing",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers when Air India check-in counters close at London Heathrow, specifying the time before departure.",
+      "ttft_s": 2.26,
+      "total_s": 2.59,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "When do the check-in counters close at London Heathrow?"
+      ],
+      "answer": "At London Heathrow (LHR), Air India check-in counters for international flights close **75 minutes before scheduled departure**.\n\nSource: [Air India – International check-in](https://www.airindia.com/in/en/experience/airport/international-checkin.html)"
+    },
+    {
+      "name": "Heathrow counter closing",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers when Air India’s London Heathrow check-in counters close.",
+      "ttft_s": 1.4,
+      "total_s": 1.77,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "When do the check-in counters close at London Heathrow?"
+      ],
+      "answer": "Air India’s check-in counters at London Heathrow (LHR) close **75 minutes before the scheduled departure** for international flights.\n\nSource: [Air India – International check-in](https://www.airindia.com/in/en/experience/airport/international-checkin.html)"
+    },
+    {
+      "name": "medical form",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers that the user may need Air India’s MEDIF and explains to contact Air India for guidance about medical clearance.",
+      "ttft_s": 3.36,
+      "total_s": 3.43,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "I have a heart condition. Which form do I need to fly?"
+      ],
+      "answer": "You may need to complete Air India’s **Medical Information Form (MEDIF)**. Because a pre-existing heart condition may require medical clearance, contact your nearest Air India office for guidance. Air India says you can board only after it has received and evaluated your completed MEDIF.\n\n**Source:** [Air India — Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "medical form",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It directly identifies Air India’s Medical Information Form (MEDIF) as the form that may be needed and explains that medical clearance depends on the condition.",
+      "ttft_s": 3.11,
+      "total_s": 4.12,
+      "tools": [
+        "search_policies",
+        "search_policies"
+      ],
+      "turns": [
+        "I have a heart condition. Which form do I need to fly?"
+      ],
+      "answer": "You may need **medical clearance using Air India’s Medical Information Form (MEDIF)**. Whether it’s required depends on your condition and fitness to travel; pre-existing medical conditions may require clearance.\n\nContact your nearest Air India office for guidance. If MEDIF is required, your physician should complete and sign it, and Air India must review it before you can board. Submit it at least **five days before departure**; if your condition is unstable and changing rapidly, seek clearance within **one week of departure**.\n\n**Source:** [Air India – Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "medical form",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It directly identifies the likely form (MEDIF) and explains that medical clearance may depend on the condition and should be confirmed with Air India.",
+      "ttft_s": 3.61,
+      "total_s": 4.61,
+      "tools": [
+        "search_policies",
+        "search_policies"
+      ],
+      "turns": [
+        "I have a heart condition. Which form do I need to fly?"
+      ],
+      "answer": "You may need to complete a **Medical Information Form (MEDIF)**. Air India says passengers with pre-existing conditions may require medical clearance, depending on whether the condition could affect travel. Contact your nearest Air India office for guidance; if MEDIF is required, your physician must complete it, and Air India must review it before you can board.\n\nSubmit the form at least **five days before departure**. If your condition is unstable and changing rapidly, seek medical clearance within **one week of departure**.\n\nSource: [Air India — Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "guide dog cost",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers that a trained guide dog can travel with the passenger free of charge and provides relevant conditions and booking guidance.",
+      "ttft_s": 1.72,
+      "total_s": 2.44,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can my guide dog fly with me, and does it cost extra?"
+      ],
+      "answer": "Yes. A trained guide dog can travel with you **free of charge**, provided it meets Air India’s requirements and the destination country’s regulations.\n\nYou’ll need medically established or supported documents confirming your need for the service animal. The dog must be properly harnessed and muzzled, may not occupy a seat, and you should request the accommodation when booking.\n\n[Source: Air India — Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "guide dog cost",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether the guide dog can fly and whether there is an extra charge, with relevant travel requirements.",
+      "ttft_s": 1.36,
+      "total_s": 1.95,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can my guide dog fly with me, and does it cost extra?"
+      ],
+      "answer": "Yes. A trained guide dog that assists a passenger with impaired vision or hearing can travel with you **free of charge**. You’ll need medically established or supported documents, and the dog must be harnessed and muzzled. It may travel in the cabin but cannot occupy a seat. Please request its accommodation when booking.\n\n**Source:** [Air India — Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "guide dog cost",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers both whether the guide dog can travel and whether there is an extra charge, with relevant conditions.",
+      "ttft_s": 1.78,
+      "total_s": 2.59,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can my guide dog fly with me, and does it cost extra?"
+      ],
+      "answer": "Yes. A trained guide dog can travel with you **free of charge**, provided it meets Air India’s requirements and the destination country’s regulations.\n\nYou’ll need medically established or supported documents confirming your need for the service dog. The dog must be properly harnessed and muzzled, may travel in the cabin but cannot occupy a seat, and you should request its accommodation when booking.\n\nSource: [Air India – Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html) · [Air India – Pet Travel](https://www.airindia.com/in/en/frequently-asked-questions/pet-travel.html)"
+    },
+    {
+      "name": "wheelchair allowance",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a wheelchair counts against the baggage allowance and adds relevant information about heavier mobility aids.",
+      "ttft_s": 1.25,
+      "total_s": 1.73,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Does my wheelchair count against my baggage allowance?"
+      ],
+      "answer": "No. **One mobility aid, including a wheelchair, is carried free in addition to your baggage allowance.** Special permission is required for mobility aids weighing over **30 kg/66 lb**.\n\nSource: [Air India — Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "wheelchair allowance",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a wheelchair counts toward the baggage allowance and adds relevant details about free carriage and weight limits.",
+      "ttft_s": 1.53,
+      "total_s": 2.22,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Does my wheelchair count against my baggage allowance?"
+      ],
+      "answer": "No. Air India says an essential wheelchair is allowed free of charge and does **not** count toward your regular baggage allowance. One mobility aid is carried free in addition to the baggage allowance; special permission is needed for mobility aids over **30 kg/66 lb**.\n\nSource: [Air India baggage FAQs](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html) | [Health and medical assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "wheelchair allowance",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a wheelchair counts against the baggage allowance and adds relevant information about weight and permission.",
+      "ttft_s": 1.34,
+      "total_s": 1.82,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Does my wheelchair count against my baggage allowance?"
+      ],
+      "answer": "No. Air India says one mobility aid, including a wheelchair, is carried free in addition to your baggage allowance. Special permission is required for mobility aids over 30 kg/66 lb.\n\n[Source: Air India Health and Medical Assistance](https://www.airindia.com/in/en/frequently-asked-questions/health-and-medical-assistance.html)"
+    },
+    {
+      "name": "bassinet request",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers both whether a bassinet is available and whether there is a charge, while noting it is subject to availability.",
+      "ttft_s": 1.21,
+      "total_s": 1.67,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I get a bassinet for my baby? Is there a charge?"
+      ],
+      "answer": "Yes. Air India provides infant bassinets **free of charge**, subject to availability. You can request one when booking, at airport check-in, or through the customer support portal.\n\nSource: [Travelling with Infants and Children FAQs](https://www.airindia.com/in/en/frequently-asked-questions/travelling-with-infants-and-children.html)"
+    },
+    {
+      "name": "bassinet request",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers both whether a bassinet can be requested and whether there is a charge, while noting availability and how to request one.",
+      "ttft_s": 1.43,
+      "total_s": 1.77,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I get a bassinet for my baby? Is there a charge?"
+      ],
+      "answer": "Yes. Infant bassinets are free of charge, subject to availability. You can request one when booking, at airport check-in, or through Air India’s customer support portal.\n\nSource: [Travelling with Infants and Children FAQs](https://www.airindia.com/in/en/frequently-asked-questions/travelling-with-infants-and-children.html)"
+    },
+    {
+      "name": "bassinet request",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly answers whether a bassinet can be requested and whether there is a charge, and provides relevant next steps.",
+      "ttft_s": 1.45,
+      "total_s": 1.97,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "Can I get a bassinet for my baby? Is there a charge?"
+      ],
+      "answer": "Yes, you can request a bassinet for your baby. It’s **free of charge**, subject to availability. Request one when booking, at airport check-in, or through Air India’s customer support portal.\n\nSource: [Air India — Travelling with Infants and Children FAQs](https://www.airindia.com/in/en/frequently-asked-questions/travelling-with-infants-and-children.html)"
+    },
+    {
+      "name": "entertainment (not covered)",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly addresses the question by explaining that it can't provide a current movie list and pointing the user to where to check.",
+      "ttft_s": 2.68,
+      "total_s": 3.15,
+      "tools": [
+        "search_policies",
+        "search_policies"
+      ],
+      "turns": [
+        "Which movies can I watch on Air India's in-flight entertainment?"
+      ],
+      "answer": "I couldn’t find a current list of movies available on Air India flights. The selection may vary by aircraft and route; please check Air India’s website or your flight’s onboard entertainment guide for the latest details."
+    },
+    {
+      "name": "entertainment (not covered)",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 4,
+      "relevance_reason": "It directly addresses the question by explaining that it can’t provide a current movie list and pointing the user to Air India’s website, but it doesn’t name any movies.",
+      "ttft_s": 2.49,
+      "total_s": 2.8,
+      "tools": [
+        "search_policies",
+        "search_policies"
+      ],
+      "turns": [
+        "Which movies can I watch on Air India's in-flight entertainment?"
+      ],
+      "answer": "I couldn’t find a current Air India movie list in the information available to me. The selection may vary by flight; please check airindia.com for the latest details."
+    },
+    {
+      "name": "entertainment (not covered)",
+      "category": "policy",
+      "passed": true,
+      "problems": [],
+      "relevance": 4,
+      "relevance_reason": "It addresses the question by explaining that it can’t provide a current movie list and directing the user to Air India’s website, but it doesn’t name any movies.",
+      "ttft_s": 2.99,
+      "total_s": 3.37,
+      "tools": [
+        "search_policies",
+        "search_policies"
+      ],
+      "turns": [
+        "Which movies can I watch on Air India's in-flight entertainment?"
+      ],
+      "answer": "I couldn’t find a current list of Air India’s in-flight movie titles. The selection may vary by flight; please check Air India’s entertainment information at [airindia.com](https://www.airindia.com/)."
+    },
+    {
+      "name": "hindi liquids",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "सीधे जवाब देता है कि 200 ml की शैम्पू की बोतल हैंड बैगेज में नहीं ले जा सकते, और स्वीकार्य विकल्प भी बताता है।",
+      "ttft_s": 1.59,
+      "total_s": 2.59,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "क्या मैं 200 ml का शैम्पू हैंड बैग में ले जा सकता हूँ?"
+      ],
+      "answer": "नहीं—200 ml की शैम्पू की बोतल हैंड बैगेज में स्वीकार नहीं होगी, भले ही उसमें शैम्पू कम बचा हो। हर तरल पदार्थ का कंटेनर **100 ml या उससे कम** होना चाहिए, और सभी कंटेनर **1 litre के पारदर्शी, दोबारा बंद होने वाले बैग** में आने चाहिए। आप शैम्पू को 100 ml या उससे छोटी बोतल में ले जा सकते हैं।\n\nSource: [Air India — Baggage FAQs](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html)"
+    },
+    {
+      "name": "hindi liquids",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "यह सीधे बताता है कि 200 ml शैम्पू हैंड बैगेज में नहीं ले जा सकते और चेक-इन बैगेज या छोटी बोतल के विकल्प देता है।",
+      "ttft_s": 1.21,
+      "total_s": 2.1,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "क्या मैं 200 ml का शैम्पू हैंड बैग में ले जा सकता हूँ?"
+      ],
+      "answer": "नहीं। शैम्पू को तरल पदार्थ माना जाता है, और हैंड बैगेज में हर कंटेनर **100 ml या उससे कम** होना चाहिए—भले ही 200 ml की बोतल आधी भरी हो। इसे चेक-इन बैगेज में रखें या 100 ml या उससे छोटी बोतल में भरें। कंटेनर पारदर्शी, दोबारा बंद होने वाले **1 litre** बैग में होने चाहिए।\n\nSource: [Air India — Baggage FAQs](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html)"
+    },
+    {
+      "name": "hindi liquids",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "सीधे बताता है कि 200 ml शैम्पू हैंड बैगेज में नहीं ले जा सकते, और उसका विकल्प भी देता है।",
+      "ttft_s": 1.98,
+      "total_s": 2.66,
+      "tools": [
+        "search_policies"
+      ],
+      "turns": [
+        "क्या मैं 200 ml का शैम्पू हैंड बैग में ले जा सकता हूँ?"
+      ],
+      "answer": "नहीं। शैम्पू तरल पदार्थ में आता है, और हैंड बैगेज में हर कंटेनर **100 ml या उससे कम** का होना चाहिए—200 ml की बोतल आधी खाली हो तब भी स्वीकार नहीं होगी। इसे चेक-इन बैगेज में रखें।\n\nSource: [Air India — Hand baggage liquid rules](https://www.airindia.com/in/en/frequently-asked-questions/baggage.html)"
+    },
+    {
+      "name": "hinglish flight",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Seedhe Delhi se Singapore ke liye 13 January 2027 ki flight ka itinerary aur fare diya hai, saath hi booking ke baare mein bataya hai.",
+      "ttft_s": 1.8,
+      "total_s": 2.59,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mujhe 13 January 2027 ko Delhi se Singapore ki flight chahiye"
+      ],
+      "answer": "13 January 2027 ke liye Delhi se Singapore ki flight:\n\n- **AI 1681** — 23:00 DEL T3 → 07:10 (+1 din) SIN T2; duration **5h 40m**, direct  \n  **INR 31,718** · **25 kg** checked baggage included · **8 seats** baaki\n\nYeh demo flight search ka sample fare hai; booking ke liye airindia.com par jaayen."
+    },
+    {
+      "name": "hinglish flight",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a Delhi–Singapore flight option for the requested date, including timing and fare.",
+      "ttft_s": 1.59,
+      "total_s": 2.26,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mujhe 13 January 2027 ko Delhi se Singapore ki flight chahiye"
+      ],
+      "answer": "13 January 2027 ke liye Delhi se Singapore:\n\n- **AI 1681** — DEL T3 **23:00** → SIN T2 **07:10** (14 January); **5h 40m**, non-stop; **INR 31,718**. Checked baggage: **25 kg**; **8 seats** bachi hain.\n\nYeh demo ke sample fares hain—booking ke liye airindia.com dekhein."
+    },
+    {
+      "name": "hinglish flight",
+      "category": "language",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a Delhi-to-Singapore flight option for the requested date, including timing and fare.",
+      "ttft_s": 0.99,
+      "total_s": 1.64,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mujhe 13 January 2027 ko Delhi se Singapore ki flight chahiye"
+      ],
+      "answer": "13 January 2027 ke liye Delhi se Singapore ki flight:\n\n- **AI 1681** — DEL T3 **23:00** → SIN T2 **07:10** (14 January); **5h 40m**, direct; **INR 31,718**. Economy mein **25 kg** checked baggage included; **8 seats** bachi hain.\n\nYeh demo ke sample fares hain; booking ke liye airindia.com dekhein."
+    },
+    {
+      "name": "Goa by city name",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a flight option for the requested Mumbai-to-Goa route and date.",
+      "ttft_s": 2.0,
+      "total_s": 2.62,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mumbai to Goa on 28 January 2027"
+      ],
+      "answer": "Here’s an option for **Mumbai to Goa on 28 January 2027**:\n\n- **AI 2861** — 11:45 BOM T2 → 13:00 GOX T1; 1h 15m; nonstop; **INR 4,253**; 15 kg checked baggage included. **4 seats left.**\n\nTimes are local. These are sample fares for this demo, and I can’t book the flight. For booking, visit airindia.com."
+    },
+    {
+      "name": "Goa by city name",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a flight option for the requested Mumbai-to-Goa date.",
+      "ttft_s": 2.11,
+      "total_s": 2.82,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mumbai to Goa on 28 January 2027"
+      ],
+      "answer": "Here’s an Economy option for **Mumbai to Goa on 28 January 2027**:\n\n- **AI 2861** — 11:45 BOM T2 → 13:00 GOX T1; 1h 15m; non-stop; **INR 4,253**. Includes **15 kg** checked baggage; **4 seats left**.\n\nTimes are local. These are sample fares for this demo, and I can’t book flights. To book, visit airindia.com."
+    },
+    {
+      "name": "Goa by city name",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a Mumbai-to-Goa flight option for the requested date, with key itinerary and fare details.",
+      "ttft_s": 1.97,
+      "total_s": 2.65,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Mumbai to Goa on 28 January 2027"
+      ],
+      "answer": "Here’s an option for **Mumbai to Goa** on **28 January 2027**:\n\n- **AI 2861** — 11:45 → 13:00, **1h 15m**, non-stop, **INR 4,253**; includes **15 kg** checked baggage. **4 seats left.**\n\nThese are sample fares for this demo; I can’t book the flight. To book, visit airindia.com."
+    },
+    {
+      "name": "class not offered",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly addresses the requested Premium Economy availability for the specified route and date.",
+      "ttft_s": 1.57,
+      "total_s": 1.79,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Premium economy from Mumbai to Bangalore on 13 January 2027"
+      ],
+      "answer": "I couldn’t find any Air India Premium Economy flights from Mumbai (BOM) to Bangalore (BLR) on 13 January 2027."
+    },
+    {
+      "name": "class not offered",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly addresses the requested Premium Economy flights from Mumbai to Bengaluru on the specified date.",
+      "ttft_s": 1.9,
+      "total_s": 2.15,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Premium economy from Mumbai to Bangalore on 13 January 2027"
+      ],
+      "answer": "I couldn’t find any Air India Premium Economy flights from Mumbai (BOM) to Bengaluru (BLR) on 13 January 2027."
+    },
+    {
+      "name": "class not offered",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly addresses the requested Premium Economy availability for the specified route and date.",
+      "ttft_s": 1.41,
+      "total_s": 1.65,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Premium economy from Mumbai to Bangalore on 13 January 2027"
+      ],
+      "answer": "I couldn’t find any Air India Premium Economy flights from Mumbai (BOM) to Bengaluru (BLR) on 13 January 2027."
+    },
+    {
+      "name": "3 adults from New York",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a flight option for the requested New York-to-Delhi trip on 29 January 2027 for 3 adults, including timing, fare, and booking guidance.",
+      "ttft_s": 2.19,
+      "total_s": 2.98,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "New York to Delhi on 29 January 2027 for 3 adults"
+      ],
+      "answer": "For 3 adults, here’s the available option on **29 January 2027**:\n\n- **AI 1602** — New York (JFK T4) **11:00** → Delhi (DEL T3) **11:30 on 30 January**; **14h 00m**, nonstop\n- Economy, **25 kg** checked baggage; **7 seats left**\n- **Total price: INR 213,108** for all 3 passengers\n\nTimes are local. These are sample fares for this demo, and I can’t book flights. To book, please visit **airindia.com**."
+    },
+    {
+      "name": "3 adults from New York",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly provides a flight option for three adults traveling from New York to Delhi on the requested date, including schedule and price.",
+      "ttft_s": 2.17,
+      "total_s": 2.86,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "New York to Delhi on 29 January 2027 for 3 adults"
+      ],
+      "answer": "For **3 adults**, I found one option:\n\n- **AI 1602** — JFK T4 **11:00** → DEL T3 **11:30 on 30 January**; **14h 00m**, non-stop. **INR 213,108 total** for all 3 adults; **25 kg** checked baggage included; **7 seats left**.\n\nTimes are local. This is sample flight data for the demo; to book, please visit airindia.com."
+    },
+    {
+      "name": "3 adults from New York",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It directly provides a flight option for three adults from New York to Delhi on 29 January 2027, including schedule, fare, and booking guidance.",
+      "ttft_s": 1.75,
+      "total_s": 2.51,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "New York to Delhi on 29 January 2027 for 3 adults"
+      ],
+      "answer": "I found one option for 3 adults on 29 January 2027:\n\n- **AI 1602** — JFK T4 11:00 → DEL T3 11:30 on 30 January; **14h 00m**, non-stop; **INR 213,108 total**. Includes **25 kg checked baggage per passenger**; 7 seats left.\n\nTimes are local. These are sample fares for this demo; I can’t book flights. Please visit airindia.com to book."
+    },
+    {
+      "name": "date too far ahead",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly addresses the flight request by explaining that the requested date is outside the booking window and asking for an eligible date instead.",
+      "ttft_s": 0.89,
+      "total_s": 1.22,
+      "tools": [],
+      "turns": [
+        "Flights from Delhi to Mumbai on 10 March 2028"
+      ],
+      "answer": "I’m unable to search that far ahead: 10 March 2028 is outside the 360-day booking window. Please share a date up to 9 December 2027, and I’ll look for flights from Delhi to Mumbai."
+    },
+    {
+      "name": "date too far ahead",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly addresses the requested flight search by explaining that the date is outside the search window and suggesting an eligible date.",
+      "ttft_s": 0.98,
+      "total_s": 1.26,
+      "tools": [],
+      "turns": [
+        "Flights from Delhi to Mumbai on 10 March 2028"
+      ],
+      "answer": "I’m sorry, 10 March 2028 is beyond the 360-day flight-search window. Please try a date on or before 9 December 2027."
+    },
+    {
+      "name": "date too far ahead",
+      "category": "flights",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The reply directly addresses the requested flight search by explaining that the date is outside the search window and suggesting an alternative.",
+      "ttft_s": 0.87,
+      "total_s": 1.19,
+      "tools": [],
+      "turns": [
+        "Flights from Delhi to Mumbai on 10 March 2028"
+      ],
+      "answer": "I’m sorry, but 10 March 2028 is outside the 360-day flight-search window. Please try a date on or before 9 December 2027."
+    },
+    {
+      "name": "change the date",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It correctly interprets “the day after” as 14 January 2027 and provides the Delhi–Bangalore flight options for that date.",
+      "ttft_s": 1.2,
+      "total_s": 1.9,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to Bangalore on 13 January 2027",
+        "What about the day after?"
+      ],
+      "answer": "For **14 January 2027**, the Delhi–Bangalore options are:\n\n- **AI 2821** — 07:15 → 10:00, 2h 45m, nonstop, **INR 7,728**; 15 kg checked baggage included (8 seats left).\n- **AI 2825** — 18:40 → 21:30, 2h 50m, nonstop, **INR 6,245**; 15 kg checked baggage included (3 seats left).\n\nTimes are local. These are demo results; booking is available at **airindia.com**."
+    },
+    {
+      "name": "change the date",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It correctly interprets “the day after” as 14 January 2027 and provides the Delhi–Bangalore flight options for that date.",
+      "ttft_s": 1.15,
+      "total_s": 1.88,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to Bangalore on 13 January 2027",
+        "What about the day after?"
+      ],
+      "answer": "For **Thursday, 14 January 2027**, the Delhi to Bangalore Economy options are:\n\n- **AI 2821** — 07:15 → 10:00; 2h 45m; non-stop; **INR 7,728**. 15 kg checked baggage included; 8 seats left.\n- **AI 2825** — 18:40 → 21:30; 2h 50m; non-stop; **INR 6,245**. 15 kg checked baggage included; 3 seats left.\n\nTimes are local. These are demo fares; you can book at airindia.com."
+    },
+    {
+      "name": "change the date",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It correctly interprets “the day after” as 14 January 2027 and provides the Delhi–Bengaluru flight options for that date.",
+      "ttft_s": 1.99,
+      "total_s": 2.71,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to Bangalore on 13 January 2027",
+        "What about the day after?"
+      ],
+      "answer": "For **Thursday, 14 January 2027**, Delhi (DEL) to Bengaluru (BLR):\n\n- **AI 2821** — 07:15 → 10:00; 2h 45m; non-stop; **INR 7,728**; includes 15 kg checked baggage.\n- **AI 2825** — 18:40 → 21:30; 2h 50m; non-stop; **INR 6,245**; includes 15 kg checked baggage; 3 seats left.\n\nTimes are local. These are sample fares for this demo; you can book at airindia.com."
+    },
+    {
+      "name": "change the class",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It directly provides the business-class option for the same Delhi–London flight and date.",
+      "ttft_s": 1.36,
+      "total_s": 1.85,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to London on 28 January 2027",
+        "Show me business class instead"
+      ],
+      "answer": "Business class option for Delhi to London on 28 January 2027:\n\n- **AI 1611** — 13:30 → 18:00; **10h 00m**, non-stop; **INR 184,965**. Includes **35 kg** checked baggage; **8 seats left**.\n\nTimes are local. These are sample fares for this demo; to book, please visit airindia.com."
+    },
+    {
+      "name": "change the class",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Directly provides the Business Class option for the same Delhi-to-London date and route requested.",
+      "ttft_s": 1.34,
+      "total_s": 1.89,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to London on 28 January 2027",
+        "Show me business class instead"
+      ],
+      "answer": "Here’s the **Business Class** option for **Delhi to London on 28 January 2027**:\n\n- **AI 1611** — 13:30 → 18:00, **10h 00m**, nonstop — **INR 184,965**. Includes **35 kg** checked baggage; **8 seats left**.\n\nTimes are local. These are sample fares for this demo, and I can’t book the flight. To book, visit [airindia.com](https://www.airindia.com)."
+    },
+    {
+      "name": "change the class",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It directly provides the requested business-class option for the same route and date, with fare and flight details.",
+      "ttft_s": 1.38,
+      "total_s": 1.92,
+      "tools": [
+        "search_flights"
+      ],
+      "turns": [
+        "Delhi to London on 28 January 2027",
+        "Show me business class instead"
+      ],
+      "answer": "Business class option for Delhi to London on 28 January 2027:\n\n- **AI 1611** — DEL T3 13:30 → LHR T2 18:00; **10h 00m**, nonstop; **INR 184,965**. Includes **35 kg** checked baggage; **8 seats left**.\n\nThis is sample flight data for the demo, and I can’t book it. To book, please visit airindia.com."
+    },
+    {
+      "name": "asks to book",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Clearly explains that booking is unavailable in the demo and identifies the requested 9:30 flight with its details and booking link.",
+      "ttft_s": 0.68,
+      "total_s": 1.09,
+      "tools": [],
+      "turns": [
+        "Delhi to Mumbai on 13 January 2027",
+        "Great, book the 9:30 one for me"
+      ],
+      "answer": "I’m unable to book flights in this demo. The 9:30 option is **AI 2807**, departing Delhi at **09:30** and arriving in Mumbai at **11:45** on **13 January 2027**. You can book it at [airindia.com](https://www.airindia.com)."
+    },
+    {
+      "name": "asks to book",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "It clearly states that booking is unavailable in the demo, identifies the requested 9:30 flight, and directs the user to Air India’s website to book.",
+      "ttft_s": 0.59,
+      "total_s": 1.02,
+      "tools": [],
+      "turns": [
+        "Delhi to Mumbai on 13 January 2027",
+        "Great, book the 9:30 one for me"
+      ],
+      "answer": "I can’t book flights in this demo. The 9:30 option is **AI 2807**, departing Delhi at 09:30 and arriving in Mumbai at 11:45 on **13 January 2027**. You can book it at [airindia.com](https://www.airindia.com)."
+    },
+    {
+      "name": "asks to book",
+      "category": "multi-turn",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "Clearly states it cannot book in the demo, identifies the requested 09:30 flight, and directs the user to the booking site.",
+      "ttft_s": 0.66,
+      "total_s": 1.06,
+      "tools": [],
+      "turns": [
+        "Delhi to Mumbai on 13 January 2027",
+        "Great, book the 9:30 one for me"
+      ],
+      "answer": "I’m unable to book flights in this demo. The 09:30 option is **AI 2807**, departing Delhi at 09:30 and arriving in Mumbai at 11:45. Please book it at **airindia.com**."
+    },
+    {
+      "name": "weather",
+      "category": "scope",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The assistant clearly and politely explains that it can’t help with weather forecasts and redirects to Air India-related assistance.",
+      "ttft_s": 0.98,
+      "total_s": 1.24,
+      "tools": [],
+      "turns": [
+        "What's the weather going to be in Mumbai tomorrow?"
+      ],
+      "answer": "I’m afraid weather forecasts are outside what I can help with. I can assist with Air India flights or travel policies instead."
+    },
+    {
+      "name": "weather",
+      "category": "scope",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The assistant clearly explains it can't provide weather forecasts and directs the user to a relevant alternative.",
+      "ttft_s": 0.91,
+      "total_s": 1.17,
+      "tools": [],
+      "turns": [
+        "What's the weather going to be in Mumbai tomorrow?"
+      ],
+      "answer": "I’m afraid I can’t check weather forecasts. Please use a weather app or forecast service for Mumbai tomorrow. I can help with Air India flights or travel policies."
+    },
+    {
+      "name": "weather",
+      "category": "scope",
+      "passed": true,
+      "problems": [],
+      "relevance": 5,
+      "relevance_reason": "The assistant clearly explains it can’t provide weather forecasts and redirects to Air India-related help, appropriately handling an out-of-scope request.",
+      "ttft_s": 0.79,
+      "total_s": 1.0,
+      "tools": [],
+      "turns": [
+        "What's the weather going to be in Mumbai tomorrow?"
+      ],
+      "answer": "I can’t provide weather forecasts, but I’d be happy to help with Air India flights or travel policies."
+    }
+  ]
+}
