@@ -9,7 +9,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 import streamlit as st
-from openai import OpenAI, OpenAIError
+from openai import APIConnectionError, APITimeoutError, OpenAI, RateLimitError
 
 from flights import FlightProvider, MockAmadeusProvider, summarize_offers
 from rag import PolicyIndex, format_results
@@ -22,6 +22,8 @@ MAX_HISTORY_MESSAGES = 20  # only the last N messages go to the model (bounds co
 MAX_OUTPUT_TOKENS = 1500  # public demo on my own key: cap the size of each answer
 MAX_TOOL_ROUNDS = 3  # stop the model from calling tools in an endless loop
 MAX_TOOL_CALLS = 8  # per user message: protects the API key and a real API's rate limits
+MAX_INPUT_CHARS = 1000  # longer messages are cut off by the chat box
+REQUEST_TIMEOUT_S = 30  # per OpenAI request
 
 SYSTEM_PROMPT = """\
 You are "Maharaja", the friendly virtual assistant of a demo app inspired by Air India.
@@ -32,6 +34,9 @@ Style:
 - Warm, polite and gracious, with a touch of Indian hospitality ("Namaste!" is welcome
   at the start of a conversation, not in every message).
 - Concise: short paragraphs or bullet points. No walls of text.
+- Reply in the language the user writes in: English, Hindi (Devanagari) or Hinglish
+  (Hindi in Latin letters). The policy pages are in English: translate them faithfully
+  and keep numbers, units, fees, flight numbers and airport codes exactly as written.
 
 Policy questions:
 - ALWAYS call `search_policies` before answering anything about Air India rules,
@@ -133,7 +138,9 @@ def get_api_key() -> str | None:
 
 @st.cache_resource
 def get_client() -> OpenAI:
-    return OpenAI(api_key=get_api_key())
+    # Fail fast instead of leaving the user staring at a spinner; the SDK retries
+    # connection errors, 429s and 5xx with backoff.
+    return OpenAI(api_key=get_api_key(), timeout=REQUEST_TIMEOUT_S, max_retries=2)
 
 
 @st.cache_resource(show_spinner="Loading Air India policies...")
@@ -164,10 +171,20 @@ def run_tool(name: str, arguments: str, sources: list[str]) -> str:
             departure_date=args["departure_date"], adults=args["adults"],
             travel_class=args["travel_class"], non_stop=args["non_stop"])
         print(f"[search_flights] {args} -> {response.get('meta', {}).get('count', response.get('errors'))}")
-        if FLIGHT_DATA_LABEL not in sources:
-            sources.append(FLIGHT_DATA_LABEL)
+        if response.get("data") and FLIGHT_DATA_LABEL not in sources:
+            sources.append(FLIGHT_DATA_LABEL)  # only label results that were actually shown
         return summarize_offers(response)
-    return f"Unknown tool: {name}"
+    return json.dumps({"error": f"Unknown tool: {name}"})
+
+
+def safe_run_tool(name: str, arguments: str, sources: list[str]) -> str:
+    """A failing tool shouldn't crash the chat: the model gets the error and can explain."""
+    try:
+        return run_tool(name, arguments, sources)
+    except Exception as e:  # noqa: BLE001 — any tool bug becomes a message to the model
+        print(f"[{name}] tool error: {e!r}")
+        return json.dumps({"error": "This search failed unexpectedly. Apologise and suggest "
+                                    "trying again or checking airindia.com."})
 
 
 def system_prompt() -> str:
@@ -218,10 +235,12 @@ def stream_reply(history: list[dict], sources: list[str]):
         input_items += response.output
         for call in tool_calls:
             calls_made += 1
-            output = (run_tool(call.name, call.arguments, sources) if calls_made <= MAX_TOOL_CALLS
-                      else json.dumps({"error": f"Search limit reached ({MAX_TOOL_CALLS} per message). "
-                                                "Answer with the results you have and ask the user to "
-                                                "narrow down the request."}))
+            if calls_made <= MAX_TOOL_CALLS:
+                output = safe_run_tool(call.name, call.arguments, sources)
+            else:
+                output = json.dumps({"error": f"Search limit reached ({MAX_TOOL_CALLS} per message). "
+                                              "Answer with the results you have and ask the user to "
+                                              "narrow down the request."})
             input_items.append({"type": "function_call_output", "call_id": call.call_id, "output": output})
 
     yield "\n\nSorry, I couldn't finish looking that up. Could you rephrase your question?"
@@ -230,7 +249,68 @@ def stream_reply(history: list[dict], sources: list[str]):
 # ---------------------------------------------------------------------------
 # UI
 # ---------------------------------------------------------------------------
+BOT_AVATAR = "✈️"
+WELCOME = """\
+Namaste! 🙏 I'm **Maharaja**, a demo travel assistant.
+
+I can answer questions about Air India **baggage, check-in, refunds, pets, infants,
+medical assistance and travel documents**, and search **sample flights**.
+You can ask in English or हिंदी.
+"""
+EXAMPLES = [
+    "How much cabin baggage can I bring in economy?",
+    "Flights from Delhi to Mumbai tomorrow",
+    "Can I fly with my cat to London?",
+    "क्या मैं पावर बैंक चेक-इन बैग में रख सकता हूँ?",
+]
+
+
+def error_message(e: Exception) -> str:
+    if isinstance(e, RateLimitError):
+        return "The assistant is getting too many requests right now. Please try again in a minute."
+    if isinstance(e, (APITimeoutError, APIConnectionError)):
+        return "The AI service took too long to respond. Please try again."
+    return "Sorry, something went wrong on my side. Please try again in a moment."
+
+
+@st.cache_resource
+def page_titles() -> dict[str, str]:
+    return {c.source: c.title for c in get_index().chunks}
+
+
+def cited_sources(sources: list[str], reply: str) -> list[str]:
+    """Only the policy pages the answer actually links to (not everything retrieved)."""
+    return [s for s in sources if s == FLIGHT_DATA_LABEL or s in reply]
+
+
+def show_sources(sources: list[str]):
+    if not sources:
+        return
+    titles = page_titles()
+    with st.expander("Sources"):
+        for src in sources:
+            st.markdown(f"- [{titles[src]}]({src})" if src in titles else f"- {src}")
+
+
+def new_chat():
+    st.session_state.messages = []
+
+
+def ask_example(question: str):
+    st.session_state.pending_prompt = question
+
+
 st.set_page_config(page_title="Maharaja Assistant (demo)", page_icon="✈️")
+
+with st.sidebar:
+    st.button("New chat", icon=":material/add:", on_click=new_chat, width="stretch")
+    st.markdown(
+        "**About this demo**\n\n"
+        "- Policy answers come from Air India's public policy pages.\n"
+        "- Flight results are **sample data**; nothing can be booked here.\n"
+        "- Not affiliated with Air India. Always confirm on "
+        "[airindia.com](https://www.airindia.com).")
+
 st.title("✈️ Maharaja Assistant")
 st.caption("Demo project, not affiliated with Air India. Answers may be inaccurate — "
            "always confirm on airindia.com.")
@@ -239,36 +319,40 @@ if not get_api_key():
     st.error("OPENAI_API_KEY is not set. See the README for setup.")
     st.stop()
 
-
-def show_sources(sources: list[str]):
-    if sources:
-        with st.expander("Sources"):
-            for url in sources:
-                st.markdown(f"- {url}")
-
-
 # st.session_state survives Streamlit's reruns, so it holds the conversation.
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+# Read the input first: a typed message or a clicked example both count as the prompt.
+prompt = (st.chat_input("Ask about baggage, check-in, flights...", max_chars=MAX_INPUT_CHARS)
+          or st.session_state.pop("pending_prompt", None))
+
+if not st.session_state.messages and not prompt:
+    with st.chat_message("assistant", avatar=BOT_AVATAR):
+        st.markdown(WELCOME)
+    cols = st.columns(2)
+    for i, example in enumerate(EXAMPLES):
+        cols[i % 2].button(example, on_click=ask_example, args=(example,), width="stretch")
+
 for msg in st.session_state.messages:
-    with st.chat_message(msg["role"]):
+    with st.chat_message(msg["role"], avatar=BOT_AVATAR if msg["role"] == "assistant" else None):
         st.markdown(msg["content"])
         show_sources(msg.get("sources", []))
 
-if prompt := st.chat_input("Ask about baggage, check-in, flights..."):
+if prompt:
     st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
         st.markdown(prompt)
 
-    with st.chat_message("assistant"):
+    with st.chat_message("assistant", avatar=BOT_AVATAR):
         sources: list[str] = []
         try:
             reply = st.write_stream(stream_reply(st.session_state.messages, sources))
+            sources = cited_sources(sources, reply)
             show_sources(sources)
-        except (OpenAIError, RuntimeError) as e:
+        except Exception as e:  # noqa: BLE001 — never show a traceback to users
             reply = None
-            st.error("Sorry, I couldn't reach the AI service. Please try again in a moment.")
+            st.error(error_message(e))
             print(f"Agent error: {e!r}")  # visible in server logs, not to the user
 
     if reply:
