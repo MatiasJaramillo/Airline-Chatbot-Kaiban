@@ -237,7 +237,7 @@ The key is never in the repo (`.streamlit/secrets.toml` is gitignored).
 - **Streamlit:** the whole UI is about 170 lines of Python with streaming built in, which fits
   the exercise's scope. The trade-off is less control over the UI than a React frontend.
 - **OpenAI Responses API with tool calling instead of a framework (LangChain etc.):** the agent
-  loop is about 40 lines and every step is visible, which makes it easy to debug and explain.
+  loop is about 50 lines and every step is visible, which makes it easy to debug and explain.
   `gpt-6-luna` was chosen for its low cost and good tool calling.
 - **NumPy instead of a vector database:** exact search over 404 vectors takes milliseconds.
   A vector DB would only add moving parts.

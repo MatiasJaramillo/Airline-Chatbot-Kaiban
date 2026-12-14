@@ -3,3 +3,6 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 .DS_Store
+
+# personal interview prep notes
+STUDY_GUIDE.md

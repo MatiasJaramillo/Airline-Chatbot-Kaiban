@@ -1,10 +1,9 @@
 """Tiny RAG over Air India policy pages: chunk -> embed -> cosine search.
 
-No vector DB on purpose: ~700 chunks fit in one numpy matrix, and a full
+No vector DB on purpose: ~400 chunks fit in one numpy matrix, and a full
 search is a single matrix-vector product (well under a millisecond).
 
-Kept separate from app.py so it can be imported by tests/evals
-without starting the Streamlit UI.
+No Streamlit in here, so the app, the agent and the evals can all import it.
 """
 
 import hashlib
